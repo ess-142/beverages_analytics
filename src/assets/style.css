@@ -1,0 +1,34 @@
+/* ===== SIDEBAR ===== */
+.sidebar-column {
+  background-color: #1b2836;
+  min-height: 100vh;
+  color: #f8f9fa;
+  padding: 25px 15px;
+}
+
+.sidebar-container {
+  text-align: center;
+}
+
+.sidebar-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #f8f9fa;
+  margin-bottom: 10px;
+}
+
+.sidebar-link {
+  color: #dcdcdc !important;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.sidebar-link:hover {
+  background-color: #495057 !important;
+  color: white !important;
+}
+
+.sidebar-link.active {
+  background-color: #007bff !important;
+  color: white !important;
+}
